@@ -7,9 +7,18 @@ Para entender mais sobre o sistema, leia um pouco sobre seus pontos principais :
 # Como utilizar o Sistema 
 Saiba passo a passo como utilizar o sistema EzHealth.
 
-## Iniciando
+### **Iniciando**
 * Como criar uma conta e realizar login
 
-## Funcionalidades
-* Como criar uma conta e realizar login
-> aaaa
+### **Primeiro contato com o sistema**
+* Entendendo a interface
+* Utilizar funcionalidades da Home
+
+### **Refeições Personalizadas**
+* Como criar uma refeição personalizada
+
+### **Exercícios**
+* Como adicionar um exercício realizado
+
+### **Dados do usuário**
+* Como visualizar e editar seus dados pessoais
