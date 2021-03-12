@@ -1,4 +1,4 @@
-# Passo-a-passo
+# Passo a passo
 1. Clique onde a ### **seta 1** está indicando para abrir a tela de cadastro.
 
 ![](https://i.imgur.com/oPGcHfJ.png)
