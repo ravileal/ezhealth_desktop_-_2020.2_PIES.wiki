@@ -17,5 +17,8 @@ Caso o usuário deseje cancelar a operação, basta clicar no botão "Cancelar".
 
 ![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/PopUpAdicionarExercicios%202.png)
 
+## Editar Exercício
+Para editar um exercício já existente, é necessário clicar no ícone do lápis, delimitado pelo quadrado vermelho 1
 
+![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/TelaEditarExercicios2.png)
 
