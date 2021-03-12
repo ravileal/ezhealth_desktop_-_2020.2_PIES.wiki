@@ -12,8 +12,8 @@ Abaixo você encontrará um passo a passo, utilizando prints das próprias telas
 * [Como criar uma conta e realizar login](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Como-criar-uma-conta-e-realizar-login)
 
 ### **Primeiro contato com o sistema**
-* Entendendo a interface
-* Utilizar funcionalidades da Home
+* [Entendendo a interface](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Entendendo-a-interface)
+* [Utilizar funcionalidades da Home](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Utilizar-funcionalidades-da-Home)
 
 ### **Refeições Personalizadas**
 * Como criar uma refeição personalizada
