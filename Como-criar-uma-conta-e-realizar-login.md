@@ -1,3 +1,10 @@
-# Realizar Login
-A tela abaixo mostra 2 possíveis opções para o usuário, mas vamos falar primeiro da funcionalidade a direita, a de Realizar Login. 
-![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/TelaLogin.png)
+# Criar uma conta - Passo a passo
+1. Clique onde a **seta 1** está indicando para abrir a tela de cadastro.
+
+![](https://i.imgur.com/oPGcHfJ.png)
+
+2. Após preencher todos os dados, clique onde a seta 2 está indicando para concluir o cadastro.
+
+![](https://i.imgur.com/ZHdbYdM.png)    
+
+ 
