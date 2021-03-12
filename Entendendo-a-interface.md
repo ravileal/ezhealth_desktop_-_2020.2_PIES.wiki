@@ -1,12 +1,19 @@
 Após realizar o login, o usuário irá se deparar com algumas informações gerais do sistema. Para um melhor entendimento, iremos dividir a tela principal em 3 partes e explicá-las separadamente.
-
+* Parte 1 - Cabeçalho 
+* Parte 2 - Menu
+* Parte 3 - Funcionalidades da Home
 
 ![](https://i.imgur.com/bQ4ioZB.png)
 
 ## Parte 1 - Cabeçalho
-Nessa parte temos uma parte mais visual do sistema, onde o usuário poderá visualizar 2 coisas : 
+Nessa primeira área, temos uma parte mais visual do sistema, onde o usuário poderá visualizar 2 coisas : 
 * Logo do sistema (Seta 1)
 * Logo de usuário (Seta 2)
 
 ![](https://i.imgur.com/as8voAN.png)
    
+## Parte 2 - Menu
+Nessa segunda área, temos o menu de funcionalidades do sistema. Cada uma, ao ser clicada, abre para o usuário a tela correspondente dentro do sistema.
+Todas essas áreas possuem um tutorial de uso aqui no wiki do EzHealth.
+
+![](https://i.imgur.com/u3yMqGJ.png)
