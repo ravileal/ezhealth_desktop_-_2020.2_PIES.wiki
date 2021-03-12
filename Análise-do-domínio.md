@@ -2,7 +2,7 @@
 
 ![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/feature_model.png)
 
-Modelo gerado a partir do [FeatureIDE ](https://github.com/FeatureIDE/FeatureIDE)
+Modelo gerado a partir do [FeatureIDE ](https://github.com/FeatureIDE/FeatureIDE).
 
 ## Descrição das Features do domínio
 
