@@ -4,7 +4,9 @@ Para entender mais sobre o sistema, leia um pouco sobre seus pontos principais :
 * [Sistema Relacionados ao EzHealth](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Sistemas-Relacionados)
 
 # Como utilizar o Sistema 
-Saiba passo a passo como utilizar o sistema EzHealth.
+O EzHealth é simples e intuitivo, porém, sabemos que nem todo usuário está acostumado com certos tipos de sistema. Logo, criamos essa área para lhe ensinar como utilizá-lo. 
+
+Abaixo você encontrará um passo a passo, utilizando prints das próprias telas da nossa aplicação, de como realizar as principais atividades contidas no sistema.
 
 ### **Iniciando**
 * Como criar uma conta e realizar login
