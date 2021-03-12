@@ -1,1 +1,0 @@
-O EzHealth é simples e intuitivo, porém, como sabemos que nem todo usuário está acostumado com todo tipo de sistema foi decidido criar uma sessão especial que mostre como utilizá-lo. Abaixo explicamos, utilizando prints das próprias telas da nossa aplicação, como realizar as principais atividades contidas no sistema. 
