@@ -7,7 +7,7 @@ Note que há um segundo quadrado vermelho mostrando que há uma opção de edita
 
 ![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/PopUpEditarMeusDados.png)
 
-Um pop-up será aberto, permitindo ao usuário realizar as alterações que desejar sobre seus dados. 
+Um pop-up será aberto, permitindo ao usuário realizar as alterações que desejar sobre seus dados. Caso o usuário deseje cancelar a operação, basta apertar no botão "Cancelar". E caso queria salvar possíveis alterações realizadas, basta clicar em "Salvar".
 
 
 
