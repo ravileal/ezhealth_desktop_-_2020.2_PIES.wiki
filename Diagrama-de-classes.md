@@ -17,6 +17,12 @@ A maioria das classes desse pacote está como uma classe concreta para sua insta
 
 Para a classe de model criamos dois layouts principais. Esses layouts servem como modelos que podem ser estendidos para as demais classes que necessitem usa-los. Existem apenas dois layouts no sistema, o layout principal nomeado de `LayoutMain` e o layout de popus nomeado de `LayoutPopup`. Eles representam respectivamente, os modelos que devem servir para apresentação principal das telas, como a home, e para apresentação de telas de popup, utilizando `JDialog`, como é caso da tela popup editar exercício. As demais classes desse pacote são classificadas entre "Telas" e "Popups", com cada uma estendendo o `LayoutMain` para as "Telas" e o `LayoutPopup` para os "Popups". 
 
-### Controllers
+### Controller
 
-Para realizar a implementação dos controladores do projeto utilizamos a interface `CRUD` do pacote `Util`, tornando obrigatório a construção do escopo das operações essenciais. Além das operações necessárias cara classes controller devera conter os métodos necessários dependendo de seu contexto. Para realizar a validação de dados e tratamento de erros foram utilizadas exceções criadas no pacote `Exceptions`. As excessões serão "levantadas" de acordo com usa necessidade e deverão ser tratadas no pacote `View` apresentando para o usuário uma mensagem de auxilie ele realizar o fluxo correto na aplicação. 
+Para realizar a implementação dos controladores do projeto utilizamos a interface `CRUD` do pacote `Util`, tornando obrigatório a construção do escopo das operações essenciais. Além das operações necessárias cara classes controller devera conter os métodos necessários dependendo de seu contexto. Para realizar a validação de dados e tratamento de erros foram utilizadas exceções criadas no pacote `Validation`. As excessões serão "levantadas" de acordo com usa necessidade e deverão ser tratadas no pacote `View` apresentando para o usuário uma mensagem de auxilie ele realizar o fluxo correto na aplicação. 
+
+### Util
+
+O pacote Util foi criado com o intuito de criar classes e interfaces utilitárias para o resto do sistema. Seu conteúdo pode variar de acordo com a necessidade de expansão classes utilitárias que forem necessárias. Essas decisão deve ser feita para cada membro da equipe. Na versão atual do sistema este pacote possui quatro classe e uma interface, sendo essa interface, nomeada de `CRUD`, que foi utilizada no pacote `Controller `descrito anteriormente. Os demais itens são classes que auxiliam na implementação dos viewers, como é o caso da classe `ViewUtils`, `DragListener` e "DatasFormatadas". Já a classe `Popular` auxilia as classes do pacote `Repository` que será descria mais a frente.
+
+
