@@ -9,7 +9,7 @@ O EzHealth é simples e intuitivo, porém, sabemos que nem todo usuário está a
 Abaixo você encontrará um passo a passo, utilizando prints das próprias telas da nossa aplicação, de como realizar as principais atividades contidas no sistema.
 
 ### **Iniciando**
-* Como criar uma conta e realizar login
+* [Como criar uma conta e realizar login](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Como-criar-uma-conta-e-realizar-login)
 
 ### **Primeiro contato com o sistema**
 * Entendendo a interface
