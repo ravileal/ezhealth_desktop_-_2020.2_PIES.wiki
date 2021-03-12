@@ -16,10 +16,10 @@ Abaixo você encontrará um passo a passo, utilizando prints das próprias telas
 * [Utilizar funcionalidades da Home](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Utilizar-funcionalidades-da-Home)
 
 ### **Refeições Personalizadas**
-* Como criar uma refeição personalizada
+* [Como criar uma refeição personalizada](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Como-criar-uma-refeição-personalizada)
 
 ### **Exercícios**
-* Como adicionar um exercício realizado
+* [Como adicionar um exercício realizado](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Como-adicionar-um-exercício-realizado)
 
 ### **Dados do usuário**
-* Como visualizar e editar seus dados pessoais
+* [Como visualizar e editar seus dados pessoais](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Como-visualizar-e-editar-seus-dados-pessoais)
