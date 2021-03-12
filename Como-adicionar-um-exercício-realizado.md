@@ -9,9 +9,13 @@ Para adicionar um exercício novo à lista de exercícios realizados basta clica
 
 ![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/TelaAdicionarExercicios2.png)
 
-Ao escolher entre um dos itens listados, basta clicar no botão "Adicionar" e um pop=up será aberto. como demonstra a imagem abaixo:
+Ao escolher entre um dos itens listados, basta clicar no botão "Adicionar" e um pop-up será aberto. como demonstra a imagem abaixo:
 
 ![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/PopUpAdicionarExercicios.png)
 
-Caso o usuário deseje cancelar a operação, basta clicar no botão "Cacelar". Mas caso deseje adicionar o alimento, é necessário preencher o campo "Minutos praticados", mostrado no quadrado vermelhor 3. Após isso, basta clicar em "Salvar", como mostra o quadrado vermelho 4 e o exercício será adicionado. 
+Caso o usuário deseje cancelar a operação, basta clicar no botão "Cancelar". Mas caso deseje adicionar o alimento, é necessário preencher o campo "Minutos praticados", mostrado no quadrado vermelho 3. Após isso, basta clicar em "Salvar", como mostra o quadrado vermelho 4 e o exercício será adicionado.
+
+![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/PopUpAdicionarExercicios%202.png)
+
+
 
