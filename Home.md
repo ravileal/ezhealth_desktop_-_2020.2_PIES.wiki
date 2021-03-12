@@ -6,3 +6,10 @@ Para entender mais sobre o sistema, leia um pouco sobre seus pontos principais :
 
 # Como utilizar o Sistema 
 Saiba passo a passo como utilizar o sistema EzHealth.
+
+## Iniciando
+* Como criar uma conta e realizar login
+
+## Funcionalidades
+* Como criar uma conta e realizar login
+> aaaa
