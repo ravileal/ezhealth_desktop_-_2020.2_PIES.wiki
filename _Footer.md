@@ -1,0 +1,1 @@
+Modelo gerado a partir do [Visual Paradigm](https://www.visual-paradigm.com/).
