@@ -1,6 +1,6 @@
 Realizamos os protótipos de alta fidelidade de algumas telas, as quais julgamos de maior importância para um entendimento mais amplo do funcionamento do sistema. A seguir temos 4 telas apresentadas, são elas: Tela de Login, Tela home, Tela de Adicionar alimentos e Popup com a tabela nutricional. 
 
-
+Obs: Todo os protótipos foram criados usando o [Adobe XD](https://www.adobe.com/br/products/xd.html).
 ## Tela de Login
 
 A tela de login acima (figura 11) será a primeira tela que o usuário verá ao entrar no sistema se não estiver logado, como pode-se perceber, além de realizar o login utilizando o usuário (email cadastrado) e a senha, o usuário também poderá realizar o cadastro no sistema, há um botão que o enviará para tal tela se clicado. 
