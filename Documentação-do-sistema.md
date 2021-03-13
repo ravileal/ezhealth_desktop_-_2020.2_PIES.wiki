@@ -1,4 +1,3 @@
-# Documentação do sistema
 ## Diagramas de projeto
 Conheça um pouco sobre a estrutura dos códigos do EzHealth visualizando nosso diagramas:
 * [Diagramas de Classe](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Diagrama-de-classes)
