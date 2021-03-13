@@ -1,5 +1,5 @@
 ## Modelagem de Tarefas
-A seguir mostramos como funciona o processo de adicionar de alimentos ou refeições ao consumo de alimentos, e também como funciona a aba de refeições.
+Dentre as técnicas existentes de projeto de interação, escolhemos a modelagem de tarefas foi para representar e articular algumas tarefas que os usuários podem desempenhar utilizando o sistema. 
 
 ### Consumo de Alimentos
 
