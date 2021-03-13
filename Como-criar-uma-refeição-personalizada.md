@@ -34,3 +34,8 @@ Após isso uma nova tela abrirá e será possível realizar as seguintes ações
 ![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/EditarRefeicaoPersonalizada3.png)
 
 Após isso basta clicar em "Salvar" e a operação está feita.
+
+## Excluir Refeição Personalizada
+Para realizar a exclusão é bem simples, basta clicar no ícone da lixeira, que está delimitado na imagem abaixo, e pronto. 
+
+![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/ExcluirRefei%C3%A7oesPersonalizadas.png)
