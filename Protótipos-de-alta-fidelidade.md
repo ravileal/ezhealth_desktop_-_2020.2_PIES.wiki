@@ -12,7 +12,7 @@ A tela de login acima será a primeira tela que o usuário verá ao entrar no si
 
 ## Tela Home
 
-A tela acima mostra a tela inicial do sistema, é a primeira que o usuário verá ao realizar login. Há um menu lateral onde todas as opções disponíveis dentro do sistema estão sendo mostradas ao usuário. Nessa tela nos é apresentado uma espécie de Diário Alimentar do usuário, é aqui onde ele pode registrar tudo o que comeu durante o dia, bem como visualizar os alimentos ou refeições prontas que ingeriu em cada horário de alimentação. Ao clicar em Café da manhã, por exemplo, ele será direcionado para uma página de Adicionar alimentos (figura 13) onde poderá então adicionar tudo o que foi ingerido por ele. 
+A tela acima mostra a tela inicial do sistema, é a primeira que o usuário verá ao realizar login. Há um menu lateral onde todas as opções disponíveis dentro do sistema estão sendo mostradas ao usuário. Nessa tela nos é apresentado uma espécie de Diário Alimentar do usuário, é aqui onde ele pode registrar tudo o que comeu durante o dia, bem como visualizar os alimentos ou refeições prontas que ingeriu em cada horário de alimentação. Ao clicar em Café da manhã, por exemplo, ele será direcionado para uma página de Adicionar alimentos onde poderá então adicionar tudo o que foi ingerido por ele. 
 					
 
 ![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/prototipo_home.png)
