@@ -14,3 +14,5 @@ Após isso, já na tela de criar nova refeição o usuário deve realizar as seg
 * E escolher, dentre as opções de alimentos na lista ao lado direito (delimitada pelo seta 4) qual irá adicionar na refeição personalizada.
 
 ![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/CriarRefei%C3%A7oesPersonalizadas.png)
+
+após isso o pop-up de alimento será mostrado novamente e o usuário 
