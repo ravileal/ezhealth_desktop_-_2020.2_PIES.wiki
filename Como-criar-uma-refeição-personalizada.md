@@ -32,3 +32,5 @@ Após isso uma nova tela abrirá e será possível realizar as seguintes ações
 * Adicionar novos alimentos dentro da refeição (seta 4).
 
 ![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/EditarRefeicaoPersonalizada3.png)
+
+Após isso basta clicar em "Salvar" e a operação está feita.
