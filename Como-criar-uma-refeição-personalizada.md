@@ -20,3 +20,8 @@ após isso o pop-up de alimento será mostrado novamente e o usuário poderá ed
 ![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/popupaddalimento.png)
 
 Após isso o usuário clica em "Salvar" e o alimento será adicionado. 
+
+## Editar Refeição Personalizada
+Para editar uma refeição já criada, é necessário clicar no ícone do lápis, delimitado pelo quadrado vermelho 1
+
+![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/EditarRefeicaoPersonalizada.png)
