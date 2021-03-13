@@ -1,3 +1,16 @@
 Para entrar na tela de Refeições Personalizadas é necessário primeiro clicar no item "Refeições Personalizadas", como mostra a imagem abaixo.
 
 ![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/Refei%C3%A7oesPersonalizadas.png)
+
+Após isso o usuário estará dentro das opções de refeições personalizadas e poderá realizar 3 ações: editar refeições adicionadas, excluir refeições adicionadas ou criar uma nova refeição personalizada.
+
+## Adicionar nova Refeição Personalizada
+Para criar uma refeição nova personalizada, basta clicar na opção "Criar nova refeição personalizada" que está delimitada pelo quadrado na imagem abaixo:
+
+![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/Refei%C3%A7oesPersonalizadas2.png)
+
+Após isso, já na tela de criar nova refeição o usuário deve realizar as seguintes ações:
+* Digitar o nome da refeição no campo delimitado pelo quadrado 3;
+* E escolher, dentre as opções de alimentos na lista ao lado direito (delimitada pelo seta 4) qual irá adicionar na refeição personalizada.
+
+![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/CriarRefei%C3%A7oesPersonalizadas.png)
