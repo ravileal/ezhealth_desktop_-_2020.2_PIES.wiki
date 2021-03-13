@@ -14,7 +14,7 @@ Abaixo você encontrará um passo a passo, utilizando prints das próprias telas
 
 ### **Primeiro contato com o sistema**
 * [Entendendo a interface](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Entendendo-a-interface)
-* [Utilizar quadro de refeições diárias](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Utilizar-funcionalidades-da-Home)
+* [Utilizar quadro de refeições diárias](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Utilizar-quadro-de-refeições-diárias)
 
 ### **Refeições Personalizadas**
 * [Como criar uma refeição personalizada](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Como-criar-uma-refeição-personalizada)
