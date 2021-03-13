@@ -2,7 +2,7 @@
 Para entender mais sobre o sistema, leia um pouco sobre seus pontos principais : 
 * [Introdução ao sistema EzHealth](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Introdução)
 * [Sistema relacionados ao EzHealth](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Sistemas-Relacionados)
-* [Veja a documentação do sistema](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Introdução)
+* [Veja a documentação do sistema](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Documentação-do-sistema)
 
 # Como utilizar o Sistema 
 O EzHealth é simples e intuitivo, porém, sabemos que nem todo usuário está acostumado com certos tipos de sistema. Logo, criamos essa área para lhe ensinar como utilizá-lo. 
