@@ -15,4 +15,8 @@ Após isso, já na tela de criar nova refeição o usuário deve realizar as seg
 
 ![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/CriarRefei%C3%A7oesPersonalizadas.png)
 
-após isso o pop-up de alimento será mostrado novamente e o usuário 
+após isso o pop-up de alimento será mostrado novamente e o usuário poderá editar a quantidade exata que irá consumir do alimento em questão (como mostra a figura abaixo):
+
+![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/popupaddalimento.png)
+
+Após isso o usuário clica em "Salvar" e o alimento será adicionado. 
