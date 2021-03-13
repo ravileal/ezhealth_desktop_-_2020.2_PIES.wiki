@@ -4,7 +4,7 @@ O diagrama de Classes abaixo mostra todas as classes do sistema EzHealth, conten
 
 ![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/class_diagram.png)
 
-Baixe a imagem em alta resolução [clickando aqui](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/class_diagram.png).
+Baixe a imagem em alta resolução [clicando aqui](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/class_diagram.png?raw=true).
 
 Modelo gerado a partir do [Visual Paradigm](https://www.visual-paradigm.com/).
 
