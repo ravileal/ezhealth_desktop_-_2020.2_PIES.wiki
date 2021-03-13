@@ -27,8 +27,8 @@ Para editar uma refeição já criada, é necessário clicar no ícone do lápis
 ![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/EditarRefeicaoPersonalizada.png)
 
 Após isso uma nova tela abrirá e será possível realizar as seguintes ações:
-* Realizar a alteração do nome da refeição;
-* Editar ou Excluir uma refeição (bem como já mostrado em passos anteriores);
-* Adicionar novos alimentos dentro da refeição.
+* Realizar a alteração do nome da refeição (quadrado 2);
+* Editar ou Excluir uma refeição como mostra o quadrado 3 (bem como já mostrado em passos anteriores);
+* Adicionar novos alimentos dentro da refeição (seta 4).
 
 ![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/EditarRefeicaoPersonalizada3.png)
