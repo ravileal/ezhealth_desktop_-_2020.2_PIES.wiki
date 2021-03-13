@@ -14,7 +14,7 @@ O quadro de refeições, que se localiza na tela principal, é uma das principai
 
 ![](https://i.imgur.com/VZdnrGc.png)
 
-* Caso deseje editar o alimento, a aba da figura a seguir será aberta, e o usuário poderá atualizar a quantidade consumida em gramas, onde a **seta 4 **indica.
+* Caso deseje editar o alimento, a aba da figura a seguir será aberta, e o usuário poderá atualizar a quantidade consumida em gramas, onde a **seta 4** está indicando.
 
 ![](https://i.imgur.com/im7pdjb.png)
 
