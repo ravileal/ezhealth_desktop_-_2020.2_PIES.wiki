@@ -2,6 +2,10 @@
 O EzHealth se inspirou em algums aplicativos muito utilizados por nosso publico alvo. Para saber mais sobre eles visite a página abaixo.
 * [Sistemas Relacionados](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Sistemas-Relacionados)
 
+## Requisitos
+Veja os requisitos do EzHealth acessando a página abaixo:
+* [Requisitos](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Requisitos-do-sistema)
+
 ## Projeto de Interação
 A interação de como os usuários realizarão atividades no sistema também foi bem planejada, confira a modelagem de tarefas e nossos protótipos de alta fidelidade.
 * [Modelagem de Tarefas](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Modelagem-de-tarefas)
