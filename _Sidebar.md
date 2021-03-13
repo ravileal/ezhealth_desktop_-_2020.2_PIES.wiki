@@ -19,3 +19,6 @@
 ### **Dados do usuário**
 * [Como visualizar e editar seus dados pessoais](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Como-visualizar-e-editar-seus-dados-pessoais)
 
+### **Documentação do sistema**
+* [Diagrama de classes](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Diagrama-de-classes)
+* [Sistemas relacionados](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Sistemas-Relacionados)
