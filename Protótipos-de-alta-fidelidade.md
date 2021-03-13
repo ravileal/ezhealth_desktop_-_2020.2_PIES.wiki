@@ -65,6 +65,6 @@ Após o usuário clicar em criar uma nova refeição personalizada, o sistema mo
 ## Refeições personalizadas
 
 
-Ao clicar no botão “Salvar” na figura anterior, a refeição será criada e ficará pronta para ser utilizada em algum momento. O sistema voltará para a tela principal de refeições personalizadas, e mostrará a nova refeição criada na lista de refeições personalizadas, no exemplo da figura, a refeição se chama “Meu almoço 2”.
+Ao clicar no botão “Salvar” na imagem anterior, a refeição será criada e ficará pronta para ser utilizada em algum momento. O sistema voltará para a tela principal de refeições personalizadas, e mostrará a nova refeição criada na lista de refeições personalizadas, no exemplo da imagem, a refeição se chama “Meu almoço 2”.
 
 ![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/prototipo_refeicaoPersonalizada_depois.png)
