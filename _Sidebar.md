@@ -21,5 +21,5 @@
 
 ### **Documentação do sistema**
 * [Diagrama de Classes](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Diagrama-de-classes)
-* [Sistemas Relacionados](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Sistemas-Relacionados)
 * [Diagramas de Sequência](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Diagramas-de-sequencia)
+* [Sistemas Relacionados](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Sistemas-Relacionados)
