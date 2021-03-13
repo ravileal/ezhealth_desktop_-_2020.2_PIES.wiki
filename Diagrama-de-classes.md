@@ -10,8 +10,8 @@ Modelo gerado a partir do [Visual Paradigm](https://www.visual-paradigm.com/).
 
 ### Model
 
-Neste pacote criamos todas as classes de modelo do sistema. Entre elas: usuario, exercicio, refeição, alimento e abstractAlimentacao. Nessa camada do sistema implementamos as regras de negócio referentes ao contexto em que o sistema está inserido.
-A maioria das classes desse pacote está como uma classe concreta para sua instanciação e possui apenas uma classe abstrata(abstractAlimentacao) para representar de forma geral atributos que estão em comum entre classes de alimento e refeição.
+Neste pacote criamos todas as classes de modelo do sistema. Entre elas: `Usuario`, `Exercicio`, `Refeição`, `Alimento`e `AbstractAlimentacao`. Nessa camada do sistema implementamos as regras de negócio referentes ao contexto em que o sistema está inserido.
+A maioria das classes desse pacote está como uma classe concreta para sua instanciação e possui apenas uma classe abstrata(`AbstractAlimentacao`) para representar de forma geral atributos que estão em comum entre classes de alimento e refeição.
 
 ### View
 
@@ -25,4 +25,7 @@ Para realizar a implementação dos controladores do projeto utilizamos a interf
 
 O pacote Util foi criado com o intuito de criar classes e interfaces utilitárias para o resto do sistema. Seu conteúdo pode variar de acordo com a necessidade de expansão classes utilitárias que forem necessárias. Essas decisão deve ser feita para cada membro da equipe. Na versão atual do sistema este pacote possui quatro classe e uma interface, sendo essa interface, nomeada de `CRUD`, que foi utilizada no pacote `Controller `descrito anteriormente. Os demais itens são classes que auxiliam na implementação dos viewers, como é o caso da classe `ViewUtils`, `DragListener` e "DatasFormatadas". Já a classe `Popular` auxilia as classes do pacote `Repository` que será descria mais a frente.
 
+### Repository 
+
+Esse pacote possui classes com a responsabilidade de armazenarem o dados do sistema localmente na memória. Assim com o foi dito antes, essas classes utilizam o _singleton_ `Popupar` que está no pacote `Util` para realizar a criação de objetos no sistema. Além disso as classes desse pacote implementam as operações básicas descritas na interface "CRUD" do pacote `Util`. Essa classe trabalha em conjunto com as classe do pacote `Model` e pacote `Controller` para realizar buscar, cadastros, atualizações e remoções dentro do sistema.
 
