@@ -25,3 +25,8 @@ Para editar um exercício já existente, é necessário clicar no ícone do láp
 Após isso uma nova tela abrirá e novamente um pop-up aparecerá para o usuário, indicando que ele precisa modificar o campo "Minutos Praticados". Após isso basta clicar em "Salvar" e pronto.
 
 ![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/PopUpAdicionarExercicios%202.png)
+
+## Remover Exercício
+Para remover um exercício da sua lista de exercícios realizados, basta clicar no ícone da lixeira, que está delimitado na imagem abaixo pelo quadrado vermelho 1.
+
+![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/PopupRemoverExercicios.png)
