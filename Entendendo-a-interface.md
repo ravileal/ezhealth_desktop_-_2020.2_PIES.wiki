@@ -23,6 +23,8 @@ Na terceira e última área temos bastante informações, pois é uma área de m
 Essa área possui 3 pontos importantes : 
 * Local para visualizar informações sobre a data atual (Seta 1).
 * Quadro com informações sobre 3 tipos de calorias : as que precisam ser consumidas pelo usuário(de acordo com a meta do cadastro do mesmo), as que foram consumidas no dia e as que foram gastas pela usuário (Seta 2).  
-* Quadro de refeições diárias que o usuário realizou e que impactará diretamente nas calorias consumidas da parte 2. 
+* Quadro de refeições diárias que o usuário realizou e que impactará diretamente nas calorias consumidas da parte 2 (Seta 3). 
 
-> Para entender como utilizar 
+> Para entender como utilizar o quadro de refeições, acesse o tutorial : [Utilizar quadro de refeições diárias](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Utilizar-quadro-de-refeições-diárias)
+
+![](https://i.imgur.com/XhjYEMJ.png)
