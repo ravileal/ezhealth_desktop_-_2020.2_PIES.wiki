@@ -21,7 +21,7 @@
 
 ### **[Documentação do sistema](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Documentação-do-sistema)**
 * [Sistemas Relacionados](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Sistemas-Relacionados)
-* [Modelagem de tarefas](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Modelagem-de-tarefas)
-* [Protótipos de alta fidelidade](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Protótipos-de-alta-fidelidade)
+* [Modelagem de Tarefas](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Modelagem-de-tarefas)
+* [Protótipos de Alta Fidelidade](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Protótipos-de-alta-fidelidade)
 * [Diagrama de Classes](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Diagrama-de-classes)
 * [Diagramas de Sequência](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Diagramas-de-sequencia)
