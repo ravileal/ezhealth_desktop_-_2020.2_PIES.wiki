@@ -1,5 +1,7 @@
 ### **[Home](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki)**
 
+> [Acesse a página do nosso sistema](https://ravileal.github.io/ezhealth_desktop_-_2020.2_PIES/)
+
 ### **Iniciando**
 * [Baixar o sistema](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Baixar-o-sistema)
 * [Como criar uma conta e realizar login](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Como-criar-uma-conta-e-realizar-login)
@@ -17,4 +19,3 @@
 ### **Dados do usuário**
 * [Como visualizar e editar seus dados pessoais](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Como-visualizar-e-editar-seus-dados-pessoais)
 
-> [Acesse a página do nosso sistema](https://ravileal.github.io/ezhealth_desktop_-_2020.2_PIES/)
