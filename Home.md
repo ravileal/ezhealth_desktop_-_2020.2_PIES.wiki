@@ -1,4 +1,4 @@
-# Bem-vindo ao wiki EzHealth !!!
+# Bem-vindo ao Wiki EzHealth !!!
 Para entender mais sobre o sistema, leia um pouco sobre seus pontos principais : 
 * [Introdução ao sistema EzHealth](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Introdução)
 * [Sistema Relacionados ao EzHealth](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/wiki/Sistemas-Relacionados)
