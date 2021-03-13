@@ -4,7 +4,7 @@ No diagrama de sequência abaixo, está descrito o processo de criação de uma 
 
 ![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/sequence_diagram_criarRefeicao.png)
 
-Baixe a imagem em alta resolução [clicando aqui](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/sequence_diagram_criarRefeicao.png?raw=true).
+Visualize a imagem em alta resolução [clicando aqui](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/sequence_diagram_criarRefeicao.png?raw=true).
 
 Modelo gerado a partir do [Visual Paradigm](https://www.visual-paradigm.com/).
 
@@ -18,7 +18,7 @@ Quando o usuário pede para adicionar exercícios, a Tela de Execícios passa es
 
 ![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/sequence_diagram_adicionarExercicio.png)
 
-Baixe a imagem em alta resolução [clicando aqui](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/sequence_diagram_adicionarExercicio.png?raw=true).
+Visualize a imagem em alta resolução [clicando aqui](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/sequence_diagram_adicionarExercicio.png?raw=true).
 
 Modelo gerado a partir do [Visual Paradigm](https://www.visual-paradigm.com/).
 
