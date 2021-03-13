@@ -22,3 +22,6 @@ Para editar um exercício já existente, é necessário clicar no ícone do láp
 
 ![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/TelaEditarExercicios2.png)
 
+Após isso uma nova tela abrirá e novamente um pop-up aparecerá para o usuário, indicando que ele precisa modificar o campo "Minutos Praticados". Após isso basta clicar em "Salvar" e pronto.
+
+![](https://github.com/ravileal/ezhealth_desktop_-_2020.2_PIES/blob/main/docs/Imagens/PopUpAdicionarExercicios%202.png)
