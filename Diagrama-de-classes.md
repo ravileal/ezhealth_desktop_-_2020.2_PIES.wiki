@@ -19,7 +19,7 @@ Para a classe de model criamos dois layouts principais. Esses layouts servem com
 
 ### Controller
 
-Para realizar a implementação dos controladores do projeto utilizamos a interface `CRUD` do pacote `Util`, tornando obrigatório a construção do escopo das operações essenciais. Além das operações necessárias cara classes controller deverá conter os métodos necessários dependendo de seu contexto. Para realizar a validação de dados e tratamento de erros foram utilizadas exceções criadas no pacote `Validation`. As exceções serão "levantadas" de acordo com usa necessidade e deverão ser tratadas no pacote `View` apresentando para o usuário uma mensagem que auxilie ele realizar o fluxo correto na aplicação. 
+Para realizar a implementação dos controladores do projeto utilizamos a interface `CRUD` do pacote `Util`, tornando obrigatório a construção do escopo das operações essenciais. Além das operações necessárias cara classes controller deverá conter os métodos necessários dependendo de seu contexto. Para realizar a validação de dados e tratamento de erros foram utilizadas exceções criadas no pacote `Validation`. As exceções serão "levantadas" de acordo com usa necessidade e deverão ser tratadas no pacote `View` apresentando para o usuário uma mensagem que auxilie ele a realizar o fluxo correto na aplicação. 
 
 ### Util
 
