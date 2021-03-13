@@ -1,6 +1,4 @@
-Dentre as técnicas existentes do Projeto de Interação, a Modelagem de Tarefas foi escolhida para representar e articular algumas tarefas que os usuários devem desempenhar ao utilizar o sistema. Escolhemos duas funcionalidades para serem especificadas e detalhadas, ambas listadas abaixo.  
-
-## Primeiro passo: Modelagem de Tarefas
+## Modelagem de Tarefas
 A seguir mostramos como funciona o processo de adicionar de alimentos ou refeições ao consumo de alimentos, e também como funciona a aba de refeições.
 
 ### Consumo de Alimentos
