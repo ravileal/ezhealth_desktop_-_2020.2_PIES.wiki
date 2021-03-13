@@ -20,6 +20,7 @@ O quadro de refeições, que se localiza na tela principal, é uma das principai
 
 * Após realizar todas os processos desejados, o usuário poderá retornar a tela Home, onde o quadro de calorias estará atualizado. 
 > As calorias consumidas mostram a soma calórica de todas as refeições adicionadas durante o dia
+
 > As calorias "a consumir" mostram as calorias que ainda precisam ser ingeridas durante aquele dia, de acordo com a meta do usuário.
 
 ![](https://i.imgur.com/y35YYgs.png)
