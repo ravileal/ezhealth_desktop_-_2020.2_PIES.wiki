@@ -30,7 +30,7 @@
 
 # Requisitos Não-Funcionais
 
-| **Identificador** | **Detalhes dos requisitos não funcionais** | **Atributo de qualidade** | **Categoria** | **Importância** | **Complexidade** |
+| **Identificador** | **Detalhes dos requisitos** | **Atributo de qualidade** | **Categoria** | **Importância** | **Complexidade** |
 | --- | --- | --- | --- | --- | --- |
 | [RNF-01] | Todo o sistema deve estar disponível para uso todos os dias da semana, exceto na manutenção programada (2:00am - 4:00am do domingo) e em manutenções urgentes. Em caso de manutenção, avisar ao usuário sobre algum possível conserto ou modificação. |Confiabilidade(Externa) | Disponibilidade | Alta | Baixa |
 | [RNF-02] | O sistema deve ser realizado com foco no usuário final, ele não deve ser muito difícil de usar ou de entender, e caso haja alguma funcionalidade mais complexa, é necessário que haja um tutorial para guiar os usuários. Para que isso ocorra o usuário deve conseguir realizar todas as ações no sistema sem precisar realizar mais do que 5 cliques, a partir da tela principal. | Usabilidade(Externa) | Inteligibilidade | Alta | Média |
