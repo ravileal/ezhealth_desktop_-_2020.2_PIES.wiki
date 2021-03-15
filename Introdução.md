@@ -9,3 +9,16 @@ O segundo tipo corresponde a 90% dos casos de diabetes [SOCIEDADE BRASILEIRA DE 
 O terceiro tipo é relacionado a gestação, podendo ser chamado de diabetes gestacional. Durante a gravidez o sangue passa a ter uma taxa elevada de glicose e normalmente se normaliza após o parto. As mulheres que apresentaram diabetes gestacional possuem maior risco de desenvolverem diabetes tipo 2 tardiamente, o mesmo ocorrendo com os filhos.
 
 De acordo com o que foi apresentado é possível perceber que boa parte do público brasileiro possui diabetes e precisam tomar os devidos cuidados para se manterem saudáveis. Além da diabetes, outras diversas doenças crônicas, como a hipertensão, afeta boa parte da população [HOSPITAL NOVO 2020]. O `EzHealth` vem com a proposta de facilitar a vida de quem tem doenças crônicas, precisa seguir uma dieta rigorosa e praticar exercícios, sejam eles na academia ou esporadicamente. Qualquer pessoa que possua alguma dessas necessidades se encaixa no perfil de usuário do `EzHealth`.
+
+
+[INSTITUTO LADO A LADO PELA VIDA 2020] Doenças crônicas. Instituto lado a lado pela vida. Disponível em: <https://www.ladoaladopelavida.org.br/doencas-cronicas-o-que-e-doencas-autoadquiridas>. Acesso em: 30 de Novembro de 2020.
+
+[HOSPITAL NOVO 2020] 10 principais doenças crônicas no Brasil. Disponível em: <https://hospitalnovo.com.br/novosaude/10-principais-doencas-cronicas-no-brasil/>. Acesso em: 30 de Novembro de 2020.
+
+[SOCIEDADE BRASILEIRA DE DIABETES 2020a] PIMAZONI NETTO, Augusto. Dados Recentes Reacendem a Polêmica Sobre o Número de Pessoas com Diabetes no Brasil. Sociedade Brasileira de Diabetes, 30 de Junho de 2020. Disponível em: <https://www.diabetes.org.br/publico/colunas/20-dr-augusto-pimazoni-netto/158-dados-recentes-reacendem-a-polemica-sobre-o-numero-de-pessoas-com-diabetes-no-brasil>. Acesso em: 03 de Dezembro de 2020.
+
+## Referências
+
+[SOCIEDADE BRASILEIRA DE DIABETES 2020b] Sociedade Brasileira de Diabetes. Tipos de diabetes. Disponível em: <https://www.diabetes.org.br/publico/diabetes-tipo-1/66-tudo-sobre-diabetes/581-tipos-de-diabetes>. Acesso em: 03 de Dezembro de 2020.
+
+[SOCIEDADE BRASILEIRA DE DIABETES 2020c] Sociedade Brasileira de Diabetes. São 12 milhões de diabéticos no Brasil. São Paulo, 25 de março de 2014. Disponível em: <https://www.diabetes.org.br/publico/noticias/421-sao-12-milhoes-de-diabeticos-no-brasil>. Acesso em: 25 de Dezembro de 2020
