@@ -25,7 +25,7 @@ Para realizar a implementação dos controladores do projeto utilizamos a interf
 
 ### Util
 
-O pacote Util foi criado com o intuito de criar classes e interfaces utilitárias para o resto do sistema. Seu conteúdo pode variar de acordo com a necessidade de expansão das classes utilitárias que forem necessárias. Essas decisões devem ser feitas para cada membro da equipe. Na versão atual do sistema este pacote possui quatro classes e uma interface, sendo essa interface, nomeada de `CRUD`, que foi utilizada no pacote `Controller `descrito anteriormente. Os demais itens são classes que auxiliam na implementação dos viewers, como é o caso da classe `ViewUtils`, `DragListener` e "DatasFormatadas". Já a classe `Popular` auxilia as classes do pacote `Repository` que será descrito mais à frente.
+O pacote Util foi criado com o intuito de criar classes e interfaces utilitárias para o resto do sistema. Seu conteúdo pode variar de acordo com a necessidade de expansão das classes utilitárias que forem necessárias. Essas decisões devem ser feitas para cada membro da equipe. Na versão atual do sistema este pacote possui quatro classes e uma interface, sendo essa interface, nomeada de `CRUD`, que foi utilizada no pacote `Controller `descrito anteriormente. Os demais itens são classes que auxiliam na implementação dos viewers, como é o caso da classe `ViewUtils`, `DragListener` e `DatasFormatadas`. Já a classe `Popular` auxilia as classes do pacote `Repository` que será descrito mais à frente.
 
 ### Repository 
 
